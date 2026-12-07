@@ -42,6 +42,7 @@ def final_amount(subtotal, points=0, express=False):
         discount = 0.0
 
     delivery = shipping_cost(subtotal, express)
+
     total = subtotal - discount + delivery
 
     return round(total, 2)
